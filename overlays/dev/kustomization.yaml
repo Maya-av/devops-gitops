@@ -6,4 +6,4 @@ resources:
 images:
   - name: mayadv/devops-flask
     newName: mayadv/devops-flask
-    newTag: "2"
+    newTag: 4
