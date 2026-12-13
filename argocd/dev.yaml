@@ -8,7 +8,10 @@ spec:
   source:
     repoURL: https://github.com/Maya-av/devops-gitops.git
     targetRevision: main
-    path: overlays/dev
+    path: helm/devops-demo
+    helm:
+      valueFiles:
+        - values.yaml
   destination:
     server: https://kubernetes.default.svc
     namespace: dev
