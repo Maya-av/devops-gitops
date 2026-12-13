@@ -8,7 +8,12 @@ spec:
   source:
     repoURL: https://github.com/Maya-av/devops-gitops.git
     targetRevision: main
-    path: overlays/prd
+    path: helm/devops-demo
+    helm:
+      releaseName: devops-demo
+      valueFiles:
+        - values.yaml
+        - values-prd.yaml
   destination:
     server: https://kubernetes.default.svc
     namespace: prd
