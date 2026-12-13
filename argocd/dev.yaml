@@ -10,6 +10,7 @@ spec:
     targetRevision: main
     path: helm/devops-demo
     helm:
+      releaseName: devops-demo
       valueFiles:
         - values.yaml
   destination:
